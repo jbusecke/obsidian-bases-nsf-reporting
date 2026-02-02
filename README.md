@@ -1,9 +1,16 @@
+# Using Obsidian to generate Reports of collaborators
+
+## How to use this repo
+
+- Pull this repo to your local machine and open the folder with [Obsidian](https://obsidian.md/)
+
+## Explanation
 Demonstration how to use Obsidian to create dreaded NSF coauthor reports. 
 
 > [!INFO] For context if you want to apply for [NSF](https://www.nsf.gov/) funding you usually have to list all people that you have collaborated with (i.e. applied for funding, worked on publications). 
 
 I made this vault to demonstrate how to dynamically generate this information using [Obsidian Bases](https://help.obsidian.md/bases) and individual project notes (in this case publications and funding but the concept can easily be adopted to more types of notes).
-## Steps
+### Steps
 I will define multiple [Formulas](https://help.obsidian.md/formulas) in the [[People.base#Science Collaboration]] view to illustrate the steps in the process, you can also combine them into one giant formula (but that might be harder to debug in the future).
 
 **Find all notes with a given person and myself in it** `works_with_me`
