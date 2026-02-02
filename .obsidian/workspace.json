@@ -1,0 +1,255 @@
+{
+  "main": {
+    "id": "22dfca23648ea037",
+    "type": "split",
+    "children": [
+      {
+        "id": "9ca12ac1418914ba",
+        "type": "split",
+        "dimension": 77.61033369214209,
+        "children": [
+          {
+            "id": "51758c43b6ebaaad",
+            "type": "tabs",
+            "dimension": 64.7004608294931,
+            "children": [
+              {
+                "id": "d31ff139e9895a25",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Captain Picard.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Captain Picard"
+                }
+              }
+            ]
+          },
+          {
+            "id": "7469650f1f3ef6e5",
+            "type": "tabs",
+            "dimension": 35.29953917050691,
+            "children": [
+              {
+                "id": "c0b2f6534e418cfd",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Jill.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Jill"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal"
+      },
+      {
+        "id": "f340fb1c599f373b",
+        "type": "tabs",
+        "dimension": 22.38966630785791,
+        "children": [
+          {
+            "id": "e6e36c2d68ef77aa",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c12f608c201f98cf",
+    "type": "split",
+    "children": [
+      {
+        "id": "bf417fa6e8e32358",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e88a1ee3cb3c22b5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ff88af10d1331ac2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "8b6dd4cb62fb29e7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 248.5
+  },
+  "right": {
+    "id": "4cc21f050bc8aef5",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ac9a9925be211c7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "197cb0777b651f51",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Captain Picard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Captain Picard"
+            }
+          },
+          {
+            "id": "a5e3422a2df4cfcc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Captain Picard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Captain Picard"
+            }
+          },
+          {
+            "id": "adf3a4159a85edc7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a8001ee0027c8d55",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "e72fbdad8e7fcf18",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Captain Picard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Captain Picard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "d31ff139e9895a25",
+  "lastOpenFiles": [
+    "Department lunch.md",
+    "Jill.md",
+    "Jill and Luis Paper.md",
+    "Julius.md",
+    "Luis.md",
+    "Nina.md",
+    "Old Paper with an alias author.md",
+    "Successful Application for funding from XYZ Foundation.md",
+    "Science Publication.md",
+    "People.base",
+    "Science Activity Reporting.md",
+    "README.md",
+    "Captain Picard.md",
+    "Welcome.md",
+    "Untitled 1.md",
+    "Untitled.md",
+    "Unsuccessful Application for Funding.md",
+    "Roger.md",
+    "Trip with Luis after conference.md"
+  ]
+}

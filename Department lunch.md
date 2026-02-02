@@ -1,0 +1,6 @@
+---
+attendees:
+  - "[[Luis]]"
+  - "[[Jill]]"
+  - "[[Julius]]"
+---

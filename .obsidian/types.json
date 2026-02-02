@@ -1,0 +1,16 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "authors": "multitext",
+    "completed": "date",
+    "categories": "multitext",
+    "attendees": "multitext",
+    "published": "date",
+    "awarded": "date",
+    "submitted": "date",
+    "organizations": "multitext",
+    "emails": "multitext"
+  }
+}

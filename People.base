@@ -1,0 +1,72 @@
+filters:
+  and:
+    - categories.contains(link("People"))
+formulas:
+  get_dates: |-
+    formula.relevant.map([
+        value.asFile().properties.awarded,
+        value.asFile().properties.submitted,
+        value.asFile().properties.published
+      ]).flat()
+      .filter(value.isType("date"))
+      .sort()
+      .reverse()
+  last_interaction: formula.get_dates[0]
+  works_with_me: file.backlinks.filter(value.asFile().links.containsAny("Julius"))
+  relevant: formula.works_with_me.filter(value.asFile().properties.type.toString().lower().containsAny("publication", "funding"))
+properties:
+  formula.get_dates:
+    displayName: get_dates
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+  - type: table
+    name: Science Collaboration
+    order:
+      - file.name
+      - formula.works_with_me
+      - formula.relevant
+      - formula.get_dates
+      - formula.last_interaction
+    sort:
+      - property: formula.relevant
+        direction: ASC
+      - property: formula.last_interaction
+        direction: DESC
+      - property: formula.test
+        direction: ASC
+      - property: formula.get_dates
+        direction: DESC
+      - property: formula.work_together
+        direction: ASC
+    columnSize:
+      file.name: 117
+      formula.get_dates: 286
+      formula.last_interaction: 214
+    rowHeight: medium
+  - type: table
+    name: Science Collaboration in the past 2 years
+    filters:
+      and:
+        - formula.last_interaction >= (today() - '2y')
+    order:
+      - file.name
+      - formula.last_interaction
+      - emails
+      - organizations
+    sort:
+      - property: formula.last_interaction
+        direction: DESC
+      - property: formula.test
+        direction: ASC
+      - property: formula.get_dates
+        direction: DESC
+      - property: formula.work_together
+        direction: ASC
+    columnSize:
+      file.name: 117
+      formula.last_interaction: 144
+      note.emails: 167
+    rowHeight: tall
